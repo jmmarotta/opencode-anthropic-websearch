@@ -1,6 +1,6 @@
 {
   "name": "opencode-anthropic-websearch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "An OpenCode plugin for Anthropic web search with citations",
   "type": "module",
   "main": "./dist/index.js",
@@ -13,6 +13,13 @@
     }
   },
   "license": "MIT",
+  "author": "jmmarotta",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jmmarotta/opencode-anthropic-websearch"
+  },
+  "keywords": ["opencode", "anthropic", "web-search", "plugin", "claude"],
+  "files": ["dist"],
   "scripts": {
     "typecheck": "bunx tsc --noEmit",
     "build": "bun build src/index.ts --outdir dist --target node --format esm --sourcemap --external @opencode-ai/plugin --external @opencode-ai/sdk && bunx tsc --emitDeclarationOnly",
