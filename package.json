@@ -1,0 +1,32 @@
+{
+  "name": "opencode-anthropic-websearch",
+  "version": "0.1.0",
+  "description": "An OpenCode plugin for Anthropic web search with citations",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "bunx tsc --noEmit",
+    "build": "bun build src/index.ts --outdir dist --target node --format esm --sourcemap --external @opencode-ai/plugin --external @opencode-ai/sdk && bunx tsc --emitDeclarationOnly",
+    "prepack": "bun run build"
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "1.0.150"
+  },
+  "devDependencies": {
+    "@opencode-ai/sdk": "1.0.150",
+    "@tsconfig/bun": "latest",
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
